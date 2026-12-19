@@ -4,7 +4,7 @@ This repository contains the code used to build ICU-RoleQA, a question-answering
 
 The dataset is not included here. This repository holds the code, together with the small result files the figures are drawn from.
 
-The code and data files use "triple" for what the paper calls a question with three role-specific answers (QA pairs).
+The code and data files use "triple" for what the paper calls QA pairs.
 
 ![The full pipeline, Phase 1 and Phase 2](figures/full_pipeline_overview.png)
 
@@ -44,7 +44,7 @@ A high band means the three answers were close to each other, not that the answe
 
 ### Phase 2: fine-tuning and evaluation
 
-Six steps, in this order. Steps 7 and 8 need a GPU; the rest run on a laptop.
+Six steps, in this order. Steps 7 and 8 need a GPU.
 
 - [`5_split.py`](phase2/5_split.py) Splits the dataset into train, dev and test by question, so every guideline appears in all three sets.
 
@@ -73,8 +73,8 @@ The result files the figures are drawn from are included:
 | [`evaluation_test.json`](phase2/data/evaluation_test.json) | margins, ranking accuracy and the similarity matrices |
 | [`bootstrap_test_prompted.json`](phase2/data/bootstrap_test_prompted.json) | confidence intervals and p-values |
 | [`scope_test.json`](phase2/data/scope_test.json) | role boundary violations per condition |
-| [`faithfulness_test.json`](phase2/data/faithfulness_test.json) | claim-level faithfulness per condition |
-| [`expert_review_phase2.csv`](phase2/data/expert_review_phase2.csv) | the 240 reviewer judgements |
+| [`faithfulness_test.json`](phase2/data/faithfulness_test.json) | faithfulness per condition |
+| [`expert_review_phase2.csv`](phase2/data/expert_review_phase2.csv) | 240 answers for 4 setups: reviewer judgements |
 
 
 ### Shared files
@@ -136,7 +136,7 @@ python phase2/5_split.py                   # master      -> train/dev/test split
 python phase2/6_build_training_data.py     # splits      -> training files
 ```
 
-Steps 7 and 8 need a GPU. Both are run once per adapter or condition:
+Steps 7 and 8 needs a GPU:
 
 ```bash
 python phase2/7_train_adapter.py --data train_shared.jsonl \
@@ -168,17 +168,17 @@ Before generating the answers, we check whether each question can be answered di
 
 After answer generation, we perform the following checks:
 
-- Faithfulness — We divide each answer into individual claims and check whether each claim is supported by the source guideline.
-- Comprehensiveness — We check whether the answer covers all the information required for the respective role.
-- Role boundary — We check whether the answer stays within the professional scope of the role.
-- Conciseness and fluency — We check the fluency of each answer and record its word count. Answers are not rejected for exceeding the word limit alone.
-- Role differentiation — We calculate the pairwise semantic similarity between the three answers to see whether any two answers are too similar.
+- Faithfulness: We divide each answer into individual claims and check whether each claim is supported by the source guideline.
+- Comprehensiveness: We check whether the answer covers all the information required for the respective role.
+- Role boundary: We check whether the answer stays within the professional scope of the role.
+- Conciseness and fluency: We check the fluency of each answer and record its word count. Answers are not rejected for exceeding the word limit alone.
+- Role differentiation: We calculate the pairwise semantic similarity between the three answers to see whether any two answers are too similar.
 
 The numbering of the stages in the code is different. In the code, `stage4` refers to role differentiation and `stage5` refers to conciseness and fluency.
 
 If an answer fails an individual check, we send the reason for failure back to the generation model and ask it to generate the answer again. The number of regeneration attempts is limited.
 
-In some cases, the results of the role boundary or role differentiation checks fall within the borderline range. We decided to keep these records but marked them as `flagged_for_review: true` in the released dataset. Users can therefore identify these records and review the answers themselves.
+In some cases, the results of the role boundary or role differentiation checks fall within the borderline range. We decided to keep these records but marked them as `flagged_for_review: true` in the released dataset. Users can check these records and review the answers themselves.
 
 We used a model from a different model family for judging the answers. The idea was to avoid having the same model generate and evaluate its own answers.
 
@@ -207,7 +207,7 @@ A temperature of 0 and a fixed seed were used for both generation and judging. T
 Each record also contains metadata about the model, prompt checksums and settings used during its generation. This makes it possible to trace the conditions under which individual records were created.
 
 
-## How to cite
+## Citation
 
 (To be added once the paper has a DOI.)
 
