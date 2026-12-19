@@ -1,8 +1,8 @@
 # ICU-RoleQA: dataset construction and role-conditioned fine-tuning
 
-This repository contains the code used to build ICU-RoleQA, a question-answering dataset based on published open-access intensive care guidelines, and to fine-tune and evaluate models on it. Each question has three answers, written for a physician, an ICU nurse and a medical student. All three answers are based on the same question and source guideline, but are adapted to the responsibilities of each role.
+This repository contains the code used to build ICU-RoleQA, a question-answering dataset based on published open-access intensive care guidelines, and to fine-tune and evaluate models on it. Each question has three answers, written for a physician, an ICU nurse and a medical student. All three answers are based on the same question and source guideline, and are adapted to the responsibilities of each role.
 
-The dataset is not included here. This repository holds the code, together with the small result files the figures are drawn from.
+The dataset is not included here. This repository holds the code.
 
 The code and data files use "triple" for what the paper calls QA pairs.
 
@@ -40,7 +40,7 @@ The sampling groups recorded in `data/review_sample.jsonl` refer to these bands,
 | mid | 0.78 – 0.85 | typical |
 | low | below 0.78 | most clearly differentiated |
 
-A high band means the three answers were close to each other, not that the answers are worse.
+A high band means the three answers were close to each other.
 
 ### Phase 2: fine-tuning and evaluation
 
