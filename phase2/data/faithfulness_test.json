@@ -1,0 +1,94 @@
+{
+  "split": "test",
+  "common_questions": 286,
+  "conditions": {
+    "shared": {
+      "physician": {
+        "mean": 0.9379926554439009,
+        "fully_supported": 176,
+        "scored": 285
+      },
+      "nurse": {
+        "mean": 0.963081881936146,
+        "fully_supported": 213,
+        "scored": 286
+      },
+      "student": {
+        "mean": 0.9543032255652685,
+        "fully_supported": 207,
+        "scored": 286
+      },
+      "overall": {
+        "mean": 0.9518086902531112,
+        "scored": 857
+      },
+      "unreadable_verdicts": 1
+    },
+    "grounded": {
+      "physician": {
+        "mean": 0.9889999987916649,
+        "fully_supported": 258,
+        "scored": 286
+      },
+      "nurse": {
+        "mean": 0.9915238981480178,
+        "fully_supported": 263,
+        "scored": 284
+      },
+      "student": {
+        "mean": 0.9688282282291024,
+        "fully_supported": 240,
+        "scored": 285
+      },
+      "overall": {
+        "mean": 0.9831144231271899,
+        "scored": 855
+      },
+      "unreadable_verdicts": 3
+    },
+    "grounded_reminder": {
+      "physician": {
+        "mean": 0.992191298626387,
+        "fully_supported": 263,
+        "scored": 283
+      },
+      "nurse": {
+        "mean": 0.9980664634510787,
+        "fully_supported": 282,
+        "scored": 286
+      },
+      "student": {
+        "mean": 0.9184345934904523,
+        "fully_supported": 186,
+        "scored": 285
+      },
+      "overall": {
+        "mean": 0.9695445025796897,
+        "scored": 854
+      },
+      "unreadable_verdicts": 4
+    },
+    "separate": {
+      "physician": {
+        "mean": 0.9171705687401767,
+        "fully_supported": 169,
+        "scored": 282
+      },
+      "nurse": {
+        "mean": 0.9342006465355109,
+        "fully_supported": 198,
+        "scored": 286
+      },
+      "student": {
+        "mean": 0.9229419344799582,
+        "fully_supported": 174,
+        "scored": 284
+      },
+      "overall": {
+        "mean": 0.9248110266269883,
+        "scored": 852
+      },
+      "unreadable_verdicts": 6
+    }
+  }
+}

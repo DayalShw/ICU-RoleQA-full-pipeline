@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/
+.venv/
+.vscode/
+
+# data/ is ignored above, except the expert review sample the README links to
+!/data/
+/data/*
+!/data/review_sample.jsonl
+
+# phase2/data is ignored by the data/ rule above, except these five small
+# result files, which the figures and tables are drawn from
+!phase2/data/
+phase2/data/*
+!phase2/data/evaluation_test.json
+!phase2/data/bootstrap_test_prompted.json
+!phase2/data/scope_test.json
+!phase2/data/faithfulness_test.json
+!phase2/data/expert_review_phase2.csv

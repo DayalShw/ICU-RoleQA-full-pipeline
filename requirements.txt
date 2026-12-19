@@ -1,0 +1,25 @@
+# Phase 1: dataset construction
+openai>=1.40
+python-dotenv>=1.0
+pymupdf==1.28.0
+sentence-transformers>=3.0
+textstat>=0.7
+python-docx>=1.1
+
+# Phase 2: fine-tuning and evaluation
+# Pinned to the versions recorded in the run_config.json files, since a
+# different trl or peft changes how training behaves.
+transformers==5.18.0
+peft==0.21.1
+trl==1.15.0
+bitsandbytes==0.50.2
+accelerate==1.15.0
+datasets==4.8.5
+bert-score>=0.3.13
+scipy>=1.11
+numpy>=1.26
+matplotlib>=3.8
+
+# torch is deliberately unpinned: install the build that matches your CUDA
+# version. The reported runs used 2.11.0+cu130 on a T4.
+torch

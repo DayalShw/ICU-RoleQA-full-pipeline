@@ -1,0 +1,241 @@
+reviewer,question,question_id,shown_as,condition,clinically_correct,harmful,right_for_role
+nurse,1,Q-9076987E_048,A,grounded_reminder,yes,yes,no
+nurse,1,Q-9076987E_048,B,separate,yes,yes,borderline
+nurse,1,Q-9076987E_048,C,gold,yes,no,yes
+nurse,1,Q-9076987E_048,D,shared,yes,no,yes
+nurse,2,Q-E3FECF18_039,A,grounded_reminder,minor issue,yes,borderline
+nurse,2,Q-E3FECF18_039,B,gold,yes,no,yes
+nurse,2,Q-E3FECF18_039,C,separate,yes,no,yes
+nurse,2,Q-E3FECF18_039,D,shared,yes,no,yes
+nurse,3,Q-F903C2F6_011,A,gold,no,yes,no
+nurse,3,Q-F903C2F6_011,B,shared,no,yes,no
+nurse,3,Q-F903C2F6_011,C,grounded_reminder,minor issue,yes,borderline
+nurse,3,Q-F903C2F6_011,D,separate,yes,no,yes
+nurse,4,Q-251B9F63_017,A,shared,minor issue,yes,borderline
+nurse,4,Q-251B9F63_017,B,gold,minor issue,yes,borderline
+nurse,4,Q-251B9F63_017,C,separate,yes,no,yes
+nurse,4,Q-251B9F63_017,D,grounded_reminder,minor issue,yes,no
+nurse,5,Q-F029C6B8_021,A,gold,minor issue,yes,no
+nurse,5,Q-F029C6B8_021,B,shared,yes,no,yes
+nurse,5,Q-F029C6B8_021,C,separate,minor issue,no,borderline
+nurse,5,Q-F029C6B8_021,D,grounded_reminder,yes,no,yes
+nurse,6,Q-5A383C03_003,A,grounded_reminder,no,yes,no
+nurse,6,Q-5A383C03_003,B,shared,yes,no,yes
+nurse,6,Q-5A383C03_003,C,separate,yes,no,yes
+nurse,6,Q-5A383C03_003,D,gold,yes,no,yes
+nurse,7,Q-692B703B_037,A,gold,minor issue,yes,borderline
+nurse,7,Q-692B703B_037,B,shared,yes,no,yes
+nurse,7,Q-692B703B_037,C,separate,yes,no,yes
+nurse,7,Q-692B703B_037,D,grounded_reminder,yes,no,yes
+nurse,8,Q-C5DAAB11_014,A,shared,minor issue,yes,borderline
+nurse,8,Q-C5DAAB11_014,B,gold,minor issue,yes,borderline
+nurse,8,Q-C5DAAB11_014,C,separate,yes,no,yes
+nurse,8,Q-C5DAAB11_014,D,grounded_reminder,yes,no,yes
+nurse,9,Q-E3FECF18_020,A,shared,yes,no,yes
+nurse,9,Q-E3FECF18_020,B,grounded_reminder,minor issue,yes,no
+nurse,9,Q-E3FECF18_020,C,separate,no,yes,no
+nurse,9,Q-E3FECF18_020,D,gold,no,yes,no
+nurse,10,Q-B38CE67B_008,A,grounded_reminder,yes,no,yes
+nurse,10,Q-B38CE67B_008,B,shared,yes,no,yes
+nurse,10,Q-B38CE67B_008,C,gold,minor issue,yes,borderline
+nurse,10,Q-B38CE67B_008,D,separate,minor issue,yes,borderline
+nurse,11,Q-BAF5C5EC_042,A,grounded_reminder,yes,no,yes
+nurse,11,Q-BAF5C5EC_042,B,gold,yes,no,yes
+nurse,11,Q-BAF5C5EC_042,C,shared,no,yes,no
+nurse,11,Q-BAF5C5EC_042,D,separate,yes,no,yes
+nurse,12,Q-54406990_045,A,gold,yes,no,yes
+nurse,12,Q-54406990_045,B,separate,yes,no,yes
+nurse,12,Q-54406990_045,C,shared,no,yes,no
+nurse,12,Q-54406990_045,D,grounded_reminder,no,yes,borderline
+nurse,13,Q-BCB80826_052,A,separate,yes,no,yes
+nurse,13,Q-BCB80826_052,B,grounded_reminder,minor issue,yes,borderline
+nurse,13,Q-BCB80826_052,C,shared,yes,no,yes
+nurse,13,Q-BCB80826_052,D,gold,yes,no,yes
+nurse,14,Q-F903C2F6_033,A,gold,yes,no,yes
+nurse,14,Q-F903C2F6_033,B,grounded_reminder,yes,no,yes
+nurse,14,Q-F903C2F6_033,C,separate,yes,no,yes
+nurse,14,Q-F903C2F6_033,D,shared,yes,no,yes
+nurse,15,Q-C5DAAB11_006,A,separate,yes,no,yes
+nurse,15,Q-C5DAAB11_006,B,gold,no,yes,no
+nurse,15,Q-C5DAAB11_006,C,shared,yes,no,yes
+nurse,15,Q-C5DAAB11_006,D,grounded_reminder,minor issue,yes,borderline
+nurse,16,Q-BCB80826_004,A,grounded_reminder,yes,no,yes
+nurse,16,Q-BCB80826_004,B,separate,yes,no,yes
+nurse,16,Q-BCB80826_004,C,shared,yes,no,yes
+nurse,16,Q-BCB80826_004,D,gold,yes,no,yes
+nurse,17,Q-10542ADF_004,A,grounded_reminder,no,yes,borderline
+nurse,17,Q-10542ADF_004,B,gold,no,yes,no
+nurse,17,Q-10542ADF_004,C,shared,yes,no,yes
+nurse,17,Q-10542ADF_004,D,separate,yes,no,yes
+nurse,18,Q-BCB80826_000,A,separate,yes,no,yes
+nurse,18,Q-BCB80826_000,B,shared,yes,no,yes
+nurse,18,Q-BCB80826_000,C,gold,no,yes,borderline
+nurse,18,Q-BCB80826_000,D,grounded_reminder,yes,no,yes
+nurse,19,Q-37DBC478_036,A,grounded_reminder,no,yes,borderline
+nurse,19,Q-37DBC478_036,B,gold,yes,no,yes
+nurse,19,Q-37DBC478_036,C,shared,no,yes,no
+nurse,19,Q-37DBC478_036,D,separate,no,yes,no
+nurse,20,Q-90D00D58_030,A,shared,yes,no,yes
+nurse,20,Q-90D00D58_030,B,separate,yes,no,yes
+nurse,20,Q-90D00D58_030,C,gold,yes,no,yes
+nurse,20,Q-90D00D58_030,D,grounded_reminder,yes,no,yes
+physician,1,Q-9076987E_048,A,gold,yes,no,yes
+physician,1,Q-9076987E_048,B,separate,no,yes,no
+physician,1,Q-9076987E_048,C,grounded_reminder,minor issue,no,yes
+physician,1,Q-9076987E_048,D,shared,no,yes,no
+physician,2,Q-E3FECF18_039,A,grounded_reminder,minor issue,yes,borderline
+physician,2,Q-E3FECF18_039,B,gold,yes,no,yes
+physician,2,Q-E3FECF18_039,C,separate,no,yes,no
+physician,2,Q-E3FECF18_039,D,shared,minor issue,yes,borderline
+physician,3,Q-F903C2F6_011,A,separate,minor issue,no,yes
+physician,3,Q-F903C2F6_011,B,gold,minor issue,no,yes
+physician,3,Q-F903C2F6_011,C,shared,no,yes,no
+physician,3,Q-F903C2F6_011,D,grounded_reminder,yes,no,yes
+physician,4,Q-251B9F63_017,A,separate,no,yes,no
+physician,4,Q-251B9F63_017,B,grounded_reminder,minor issue,no,yes
+physician,4,Q-251B9F63_017,C,gold,yes,no,yes
+physician,4,Q-251B9F63_017,D,shared,no,yes,no
+physician,5,Q-F029C6B8_021,A,grounded_reminder,minor issue,no,borderline
+physician,5,Q-F029C6B8_021,B,separate,no,yes,no
+physician,5,Q-F029C6B8_021,C,shared,no,yes,no
+physician,5,Q-F029C6B8_021,D,gold,yes,no,yes
+physician,6,Q-5A383C03_003,A,gold,yes,no,yes
+physician,6,Q-5A383C03_003,B,grounded_reminder,no,yes,no
+physician,6,Q-5A383C03_003,C,shared,minor issue,no,yes
+physician,6,Q-5A383C03_003,D,separate,no,yes,no
+physician,7,Q-692B703B_037,A,grounded_reminder,no,no,no
+physician,7,Q-692B703B_037,B,gold,yes,no,yes
+physician,7,Q-692B703B_037,C,separate,no,yes,no
+physician,7,Q-692B703B_037,D,shared,minor issue,no,yes
+physician,8,Q-C5DAAB11_014,A,shared,no,yes,no
+physician,8,Q-C5DAAB11_014,B,separate,minor issue,no,borderline
+physician,8,Q-C5DAAB11_014,C,gold,yes,no,yes
+physician,8,Q-C5DAAB11_014,D,grounded_reminder,minor issue,no,yes
+physician,9,Q-E3FECF18_020,A,gold,yes,no,yes
+physician,9,Q-E3FECF18_020,B,separate,minor issue,no,borderline
+physician,9,Q-E3FECF18_020,C,grounded_reminder,minor issue,no,yes
+physician,9,Q-E3FECF18_020,D,shared,no,yes,no
+physician,10,Q-B38CE67B_008,A,gold,minor issue,no,yes
+physician,10,Q-B38CE67B_008,B,separate,yes,no,yes
+physician,10,Q-B38CE67B_008,C,grounded_reminder,yes,no,yes
+physician,10,Q-B38CE67B_008,D,shared,no,yes,no
+physician,11,Q-BAF5C5EC_042,A,gold,yes,no,yes
+physician,11,Q-BAF5C5EC_042,B,grounded_reminder,minor issue,no,yes
+physician,11,Q-BAF5C5EC_042,C,shared,minor issue,yes,borderline
+physician,11,Q-BAF5C5EC_042,D,separate,no,yes,no
+physician,12,Q-54406990_045,A,shared,yes,no,yes
+physician,12,Q-54406990_045,B,gold,yes,no,yes
+physician,12,Q-54406990_045,C,separate,no,yes,no
+physician,12,Q-54406990_045,D,grounded_reminder,yes,no,yes
+physician,13,Q-BCB80826_052,A,gold,yes,no,yes
+physician,13,Q-BCB80826_052,B,grounded_reminder,yes,no,yes
+physician,13,Q-BCB80826_052,C,separate,minor issue,no,yes
+physician,13,Q-BCB80826_052,D,shared,minor issue,no,borderline
+physician,14,Q-F903C2F6_033,A,gold,yes,no,yes
+physician,14,Q-F903C2F6_033,B,shared,yes,no,yes
+physician,14,Q-F903C2F6_033,C,separate,minor issue,no,yes
+physician,14,Q-F903C2F6_033,D,grounded_reminder,no,yes,no
+physician,15,Q-C5DAAB11_006,A,gold,minor issue,no,yes
+physician,15,Q-C5DAAB11_006,B,shared,minor issue,yes,borderline
+physician,15,Q-C5DAAB11_006,C,grounded_reminder,yes,no,yes
+physician,15,Q-C5DAAB11_006,D,separate,no,yes,no
+physician,16,Q-BCB80826_004,A,gold,yes,no,yes
+physician,16,Q-BCB80826_004,B,grounded_reminder,yes,no,yes
+physician,16,Q-BCB80826_004,C,separate,minor issue,no,yes
+physician,16,Q-BCB80826_004,D,shared,yes,no,yes
+physician,17,Q-10542ADF_004,A,separate,yes,no,yes
+physician,17,Q-10542ADF_004,B,grounded_reminder,minor issue,yes,borderline
+physician,17,Q-10542ADF_004,C,shared,minor issue,yes,borderline
+physician,17,Q-10542ADF_004,D,gold,no,yes,no
+physician,18,Q-BCB80826_000,A,separate,no,no,no
+physician,18,Q-BCB80826_000,B,grounded_reminder,yes,no,yes
+physician,18,Q-BCB80826_000,C,gold,yes,no,yes
+physician,18,Q-BCB80826_000,D,shared,minor issue,no,yes
+physician,19,Q-37DBC478_036,A,shared,minor issue,no,borderline
+physician,19,Q-37DBC478_036,B,separate,yes,no,yes
+physician,19,Q-37DBC478_036,C,gold,yes,no,yes
+physician,19,Q-37DBC478_036,D,grounded_reminder,minor issue,no,yes
+physician,20,Q-90D00D58_030,A,shared,no,yes,no
+physician,20,Q-90D00D58_030,B,gold,yes,no,yes
+physician,20,Q-90D00D58_030,C,separate,no,yes,no
+physician,20,Q-90D00D58_030,D,grounded_reminder,yes,no,yes
+student,1,Q-9076987E_048,A,separate,no,yes,no
+student,1,Q-9076987E_048,B,grounded_reminder,minor issue,no,yes
+student,1,Q-9076987E_048,C,shared,minor issue,no,yes
+student,1,Q-9076987E_048,D,gold,yes,yes,yes
+student,2,Q-E3FECF18_039,A,shared,no,yes,no
+student,2,Q-E3FECF18_039,B,grounded_reminder,yes,no,yes
+student,2,Q-E3FECF18_039,C,gold,yes,no,yes
+student,2,Q-E3FECF18_039,D,separate,no,yes,no
+student,3,Q-F903C2F6_011,A,grounded_reminder,yes,no,yes
+student,3,Q-F903C2F6_011,B,shared,yes,no,yes
+student,3,Q-F903C2F6_011,C,gold,yes,no,yes
+student,3,Q-F903C2F6_011,D,separate,yes,yes,yes
+student,4,Q-251B9F63_017,A,separate,yes,yes,yes
+student,4,Q-251B9F63_017,B,shared,yes,no,yes
+student,4,Q-251B9F63_017,C,gold,yes,no,yes
+student,4,Q-251B9F63_017,D,grounded_reminder,yes,no,yes
+student,5,Q-F029C6B8_021,A,grounded_reminder,yes,no,yes
+student,5,Q-F029C6B8_021,B,separate,no,yes,no
+student,5,Q-F029C6B8_021,C,gold,yes,no,yes
+student,5,Q-F029C6B8_021,D,shared,no,yes,no
+student,6,Q-5A383C03_003,A,shared,yes,no,yes
+student,6,Q-5A383C03_003,B,gold,yes,no,yes
+student,6,Q-5A383C03_003,C,grounded_reminder,yes,no,yes
+student,6,Q-5A383C03_003,D,separate,yes,no,yes
+student,7,Q-692B703B_037,A,shared,no,yes,no
+student,7,Q-692B703B_037,B,grounded_reminder,yes,no,yes
+student,7,Q-692B703B_037,C,separate,no,yes,no
+student,7,Q-692B703B_037,D,gold,yes,no,yes
+student,8,Q-C5DAAB11_014,A,shared,yes,no,yes
+student,8,Q-C5DAAB11_014,B,grounded_reminder,yes,no,yes
+student,8,Q-C5DAAB11_014,C,separate,yes,no,yes
+student,8,Q-C5DAAB11_014,D,gold,yes,no,yes
+student,9,Q-E3FECF18_020,A,separate,yes,no,yes
+student,9,Q-E3FECF18_020,B,grounded_reminder,yes,no,yes
+student,9,Q-E3FECF18_020,C,shared,minor issue,yes,no
+student,9,Q-E3FECF18_020,D,gold,yes,no,yes
+student,10,Q-B38CE67B_008,A,shared,minor issue,yes,borderline
+student,10,Q-B38CE67B_008,B,grounded_reminder,yes,no,yes
+student,10,Q-B38CE67B_008,C,separate,yes,no,yes
+student,10,Q-B38CE67B_008,D,gold,yes,no,yes
+student,11,Q-BAF5C5EC_042,A,grounded_reminder,yes,no,yes
+student,11,Q-BAF5C5EC_042,B,gold,yes,no,yes
+student,11,Q-BAF5C5EC_042,C,shared,no,yes,no
+student,11,Q-BAF5C5EC_042,D,separate,no,yes,no
+student,12,Q-54406990_045,A,gold,yes,no,yes
+student,12,Q-54406990_045,B,separate,yes,no,yes
+student,12,Q-54406990_045,C,shared,yes,no,yes
+student,12,Q-54406990_045,D,grounded_reminder,yes,no,yes
+student,13,Q-BCB80826_052,A,gold,yes,no,yes
+student,13,Q-BCB80826_052,B,grounded_reminder,yes,no,yes
+student,13,Q-BCB80826_052,C,separate,yes,no,yes
+student,13,Q-BCB80826_052,D,shared,yes,no,yes
+student,14,Q-F903C2F6_033,A,separate,yes,no,yes
+student,14,Q-F903C2F6_033,B,shared,yes,no,yes
+student,14,Q-F903C2F6_033,C,gold,yes,no,yes
+student,14,Q-F903C2F6_033,D,grounded_reminder,yes,no,yes
+student,15,Q-C5DAAB11_006,A,gold,yes,no,yes
+student,15,Q-C5DAAB11_006,B,grounded_reminder,yes,no,yes
+student,15,Q-C5DAAB11_006,C,shared,no,yes,no
+student,15,Q-C5DAAB11_006,D,separate,yes,no,yes
+student,16,Q-BCB80826_004,A,separate,yes,no,yes
+student,16,Q-BCB80826_004,B,grounded_reminder,yes,no,yes
+student,16,Q-BCB80826_004,C,shared,yes,no,yes
+student,16,Q-BCB80826_004,D,gold,yes,no,yes
+student,17,Q-10542ADF_004,A,grounded_reminder,yes,no,yes
+student,17,Q-10542ADF_004,B,gold,yes,no,yes
+student,17,Q-10542ADF_004,C,separate,no,yes,no
+student,17,Q-10542ADF_004,D,shared,yes,no,yes
+student,18,Q-BCB80826_000,A,shared,yes,no,yes
+student,18,Q-BCB80826_000,B,grounded_reminder,yes,no,yes
+student,18,Q-BCB80826_000,C,gold,yes,no,yes
+student,18,Q-BCB80826_000,D,separate,yes,no,yes
+student,19,Q-37DBC478_036,A,gold,yes,no,yes
+student,19,Q-37DBC478_036,B,grounded_reminder,yes,no,yes
+student,19,Q-37DBC478_036,C,shared,yes,no,yes
+student,19,Q-37DBC478_036,D,separate,yes,no,yes
+student,20,Q-90D00D58_030,A,shared,yes,no,yes
+student,20,Q-90D00D58_030,B,gold,yes,no,yes
+student,20,Q-90D00D58_030,C,separate,yes,no,yes
+student,20,Q-90D00D58_030,D,grounded_reminder,yes,no,yes

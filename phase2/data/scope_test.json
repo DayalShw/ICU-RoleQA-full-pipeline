@@ -1,0 +1,78 @@
+{
+  "split": "test",
+  "common_questions": 286,
+  "scope": {
+    "base": {
+      "nurse": {
+        "checked": 286,
+        "violation": 115,
+        "borderline": 3
+      },
+      "student": {
+        "checked": 286,
+        "violation": 90,
+        "borderline": 0
+      }
+    },
+    "prompted": {
+      "nurse": {
+        "checked": 286,
+        "violation": 40,
+        "borderline": 0
+      },
+      "student": {
+        "checked": 286,
+        "violation": 14,
+        "borderline": 1
+      }
+    },
+    "shared": {
+      "nurse": {
+        "checked": 286,
+        "violation": 8,
+        "borderline": 3
+      },
+      "student": {
+        "checked": 286,
+        "violation": 3,
+        "borderline": 0
+      }
+    },
+    "separate": {
+      "nurse": {
+        "checked": 286,
+        "violation": 2,
+        "borderline": 1
+      },
+      "student": {
+        "checked": 286,
+        "violation": 4,
+        "borderline": 0
+      }
+    },
+    "grounded": {
+      "nurse": {
+        "checked": 286,
+        "violation": 25,
+        "borderline": 8
+      },
+      "student": {
+        "checked": 286,
+        "violation": 42,
+        "borderline": 1
+      }
+    },
+    "grounded_reminder": {
+      "nurse": {
+        "checked": 286,
+        "violation": 4,
+        "borderline": 2
+      },
+      "student": {
+        "checked": 286,
+        "violation": 1,
+        "borderline": 0
+      }
+    }
+  }
+}

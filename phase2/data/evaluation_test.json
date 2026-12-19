@@ -1,0 +1,282 @@
+{
+  "split": "test",
+  "common_questions": 286,
+  "baseline": "prompted",
+  "matrix": {
+    "base": {
+      "physician": {
+        "physician": -0.05159220161432176,
+        "nurse": -0.06632882160589691,
+        "student": -0.041667140166517805
+      },
+      "nurse": {
+        "physician": -0.05159220161432176,
+        "nurse": -0.06632882160589691,
+        "student": -0.041667140166517805
+      },
+      "student": {
+        "physician": -0.05159220285174336,
+        "nurse": -0.06632882160589691,
+        "student": -0.041667140166517805
+      }
+    },
+    "prompted": {
+      "physician": {
+        "physician": 0.0038302725311645494,
+        "nurse": -0.05078304079572924,
+        "student": -0.028164451687291047
+      },
+      "nurse": {
+        "physician": -0.1467687563166361,
+        "nurse": -0.028707146970127786,
+        "student": -0.1674405334930919
+      },
+      "student": {
+        "physician": -0.021180123310142126,
+        "nurse": -0.08294578760368196,
+        "student": 0.023525131013471524
+      }
+    },
+    "shared": {
+      "physician": {
+        "physician": 0.0861340801938196,
+        "nurse": 0.0208561244340112,
+        "student": 0.03966412161053785
+      },
+      "nurse": {
+        "physician": -0.02598805418956481,
+        "nurse": 0.19206074932655254,
+        "student": -0.062120615565942575
+      },
+      "student": {
+        "physician": 0.019274623011229917,
+        "nurse": -0.04264384559181664,
+        "student": 0.1052747886282737
+      }
+    },
+    "separate": {
+      "physician": {
+        "physician": 0.04867514667843657,
+        "nurse": -0.0013084774612004614,
+        "student": 0.01994519846447112
+      },
+      "nurse": {
+        "physician": -0.06659195838590523,
+        "nurse": 0.14270025216632398,
+        "student": -0.08874813210906239
+      },
+      "student": {
+        "physician": -0.008563831865472452,
+        "nurse": -0.055902985547039534,
+        "student": 0.07556674600854822
+      }
+    },
+    "grounded": {
+      "physician": {
+        "physician": 0.14468069336156464,
+        "nurse": 0.07117430278030061,
+        "student": 0.10394741308719076
+      },
+      "nurse": {
+        "physician": 0.07260785011576254,
+        "nurse": 0.17724906857747427,
+        "student": 0.033047708832509036
+      },
+      "student": {
+        "physician": 0.13149797835084448,
+        "nurse": 0.055043737549821996,
+        "student": 0.14309366739453125
+      }
+    },
+    "grounded_reminder": {
+      "physician": {
+        "physician": 0.1592832230946531,
+        "nurse": 0.046466605286695994,
+        "student": 0.11514723262839366
+      },
+      "nurse": {
+        "physician": -0.012056816061669667,
+        "nurse": 0.19536267544006133,
+        "student": -0.04906253814041921
+      },
+      "student": {
+        "physician": 0.09150813018601452,
+        "nurse": -0.006156156443517779,
+        "student": 0.1532340379549073
+      }
+    }
+  },
+  "comparison": {
+    "base": {
+      "n": 286,
+      "mean_margin": 2.062369337726584e-10,
+      "better_than_baseline": 0,
+      "p_value": 1.1870754623494623e-48,
+      "per_role": {
+        "physician": {
+          "mean_margin": 0.002405779271885603,
+          "p_value_bonferroni": 7.128542087601445e-26
+        },
+        "nurse": {
+          "mean_margin": -0.019699150715477134,
+          "p_value_bonferroni": 4.258269889451962e-48
+        },
+        "student": {
+          "mean_margin": 0.017293372062302335,
+          "p_value_bonferroni": 1.8186814108856786e-37
+        }
+      }
+    },
+    "prompted": {
+      "n": 286,
+      "mean_margin": 0.08242986772593149,
+      "better_than_baseline": 0,
+      "p_value": null,
+      "per_role": {
+        "physician": {
+          "mean_margin": 0.043304018772674695,
+          "p_value_bonferroni": null
+        },
+        "nurse": {
+          "mean_margin": 0.1283974979347362,
+          "p_value_bonferroni": null
+        },
+        "student": {
+          "mean_margin": 0.07558808647038356,
+          "p_value_bonferroni": null
+        }
+      }
+    },
+    "shared": {
+      "n": 286,
+      "mean_margin": 0.13631614709813947,
+      "better_than_baseline": 278,
+      "p_value": 7.82068747007311e-48,
+      "per_role": {
+        "physician": {
+          "mean_margin": 0.05587395717154507,
+          "p_value_bonferroni": 8.576655378987114e-06
+        },
+        "nurse": {
+          "mean_margin": 0.23611508420430624,
+          "p_value_bonferroni": 1.7962457612570969e-44
+        },
+        "student": {
+          "mean_margin": 0.11695939991856706,
+          "p_value_bonferroni": 1.172807797128229e-26
+        }
+      }
+    },
+    "separate": {
+      "n": 286,
+      "mean_margin": 0.12250907943513777,
+      "better_than_baseline": 261,
+      "p_value": 5.25056377018203e-45,
+      "per_role": {
+        "physician": {
+          "mean_margin": 0.039356786176801245,
+          "p_value_bonferroni": 0.38841814172678146
+        },
+        "nurse": {
+          "mean_margin": 0.22037029741380781,
+          "p_value_bonferroni": 1.212700656810265e-43
+        },
+        "student": {
+          "mean_margin": 0.10780015471480421,
+          "p_value_bonferroni": 2.729363746072803e-20
+        }
+      }
+    },
+    "grounded": {
+      "n": 286,
+      "mean_margin": 0.0771213113251185,
+      "better_than_baseline": 123,
+      "p_value": 0.010195711045147174,
+      "per_role": {
+        "physician": {
+          "mean_margin": 0.05711983542781896,
+          "p_value_bonferroni": 0.0012008051696342564
+        },
+        "nurse": {
+          "mean_margin": 0.1244212891033385,
+          "p_value_bonferroni": 1.0
+        },
+        "student": {
+          "mean_margin": 0.04982280944419803,
+          "p_value_bonferroni": 5.787332740568897e-06
+        }
+      }
+    },
+    "grounded_reminder": {
+      "n": 286,
+      "mean_margin": 0.13831890258729101,
+      "better_than_baseline": 275,
+      "p_value": 3.2310024269164624e-46,
+      "per_role": {
+        "physician": {
+          "mean_margin": 0.07847630413710828,
+          "p_value_bonferroni": 9.737536666786716e-16
+        },
+        "nurse": {
+          "mean_margin": 0.2259223525411058,
+          "p_value_bonferroni": 3.6132725293254094e-41
+        },
+        "student": {
+          "mean_margin": 0.11055805108365895,
+          "p_value_bonferroni": 2.4053114254165213e-16
+        }
+      }
+    }
+  },
+  "accuracy": {
+    "base": {
+      "overall": 0.3333333333333333,
+      "per_role": {
+        "physician": 0.2972027972027972,
+        "nurse": 0.2692307692307692,
+        "student": 0.43356643356643354
+      }
+    },
+    "prompted": {
+      "overall": 0.8181818181818182,
+      "per_role": {
+        "physician": 0.6783216783216783,
+        "nurse": 0.9895104895104895,
+        "student": 0.7867132867132867
+      }
+    },
+    "shared": {
+      "overall": 0.8939393939393939,
+      "per_role": {
+        "physician": 0.7272727272727273,
+        "nurse": 1.0,
+        "student": 0.9545454545454546
+      }
+    },
+    "separate": {
+      "overall": 0.8764568764568764,
+      "per_role": {
+        "physician": 0.6573426573426573,
+        "nurse": 1.0,
+        "student": 0.972027972027972
+      }
+    },
+    "grounded": {
+      "overall": 0.68997668997669,
+      "per_role": {
+        "physician": 0.6363636363636364,
+        "nurse": 0.8531468531468531,
+        "student": 0.5804195804195804
+      }
+    },
+    "grounded_reminder": {
+      "overall": 0.8508158508158509,
+      "per_role": {
+        "physician": 0.7132867132867133,
+        "nurse": 0.9965034965034965,
+        "student": 0.8426573426573427
+      }
+    }
+  },
+  "scope": {}
+}
