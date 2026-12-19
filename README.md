@@ -40,7 +40,7 @@ The sampling groups recorded in `data/review_sample.jsonl` refer to these bands,
 | mid | 0.78 – 0.85 | typical |
 | low | below 0.78 | most clearly differentiated |
 
-A high band means the three answers were close to each other.
+A high band means the three answers were close to each other, not that the answers are worse.
 
 ### Phase 2: fine-tuning and evaluation
 
@@ -74,7 +74,7 @@ The result files the figures are drawn from are included:
 | [`bootstrap_test_prompted.json`](phase2/data/bootstrap_test_prompted.json) | confidence intervals and p-values |
 | [`scope_test.json`](phase2/data/scope_test.json) | role boundary violations per condition |
 | [`faithfulness_test.json`](phase2/data/faithfulness_test.json) | faithfulness per condition |
-| [`expert_review_phase2.csv`](phase2/data/expert_review_phase2.csv) | 240 answers for 4 setups: reviewer judgements |
+| [`expert_review_phase2.csv`](phase2/data/expert_review_phase2.csv) | the 240 reviewer judgements |
 
 
 ### Shared files
@@ -136,7 +136,7 @@ python phase2/5_split.py                   # master      -> train/dev/test split
 python phase2/6_build_training_data.py     # splits      -> training files
 ```
 
-Steps 7 and 8 needs a GPU:
+Steps 7 and 8 need a GPU. Both are run once per adapter or condition:
 
 ```bash
 python phase2/7_train_adapter.py --data train_shared.jsonl \
@@ -153,13 +153,13 @@ python phase2/faithfulness.py --conditions shared separate grounded grounded_rem
 python phase2/make_figures.py
 ```
 
-`faithfulness.py` defaults to two conditions. 
+`faithfulness.py` defaults to two conditions.
 
-`--scope` on step 9 runs the role boundary judge and writes `scope_test.json` (figure 5B)
+`--scope` on step 9 runs the role boundary judge and writes `scope_test.json` (figure 5B).
 
 `9_evaluate.py` scores every answer with BERTScore. `10_bootstrap.py` reuses those margins.
 
-The figures need the dataset file. Place it in `phase2/data/`
+The attrition and similarity figures need the dataset file. Place it in `phase2/data/`
 
 
 ## How the filtering works
