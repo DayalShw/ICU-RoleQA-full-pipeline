@@ -20,3 +20,8 @@ phase2/data/*
 !phase2/data/scope_test.json
 !phase2/data/faithfulness_test.json
 !phase2/data/expert_review_phase2.csv
+
+# adapters: keep the run configs, never the weights
+phase2/adapters/**
+!phase2/adapters/*/
+!phase2/adapters/*/run_config.json

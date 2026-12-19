@@ -75,7 +75,7 @@ The faithfulness judge is the same Mistral model listed above.
 
 ### Library versions
 
-The three per-role adapters record their environment in `run_config.json`:
+The three per-role adapters record their environment in their `run_config.json`, included under [`phase2/adapters/`](phase2/adapters/):
 
 | package | version |
 |---|---|
@@ -89,7 +89,7 @@ The three per-role adapters record their environment in `run_config.json`:
 
 GPU Tesla T4, mixed precision off.
 
-The shared adapter was trained before the script logged versions, so its `run_config.json` has no `library_versions` and no `mixed_precision` field. Its training log records `compute dtype: bfloat16`, which means it ran with mixed precision on an Ampere-class GPU. So the shared and the per-role adapters were not trained in identical numerical settings.
+The shared adapter was trained before the script logged versions, so its [`run_config.json`](phase2/adapters/shared/run_config.json) has no `library_versions` and no `mixed_precision` field. Its training log records `compute dtype: bfloat16`, which means it ran with mixed precision on an Ampere-class GPU. So the shared and the per-role adapters were not trained in identical numerical settings.
 
 
 ## Licence

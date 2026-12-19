@@ -1,0 +1,35 @@
+{
+  "adapter_name": "nurse",
+  "base_model": "Qwen/Qwen3-8B",
+  "training_file": "train_nurse.jsonl",
+  "training_examples": 1076,
+  "dev_file": "dev_nurse.jsonl",
+  "dev_examples": 153,
+  "checkpoint_selected_on": "lowest eval_loss",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "learning_rate": 0.0001,
+  "epochs": 5,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "max_seq_length": 1536,
+  "seed": 42,
+  "mixed_precision": "off",
+  "library_versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.18.0",
+    "peft": "0.21.1",
+    "trl": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0",
+    "datasets": "4.8.5",
+    "gpu": "Tesla T4"
+  }
+}

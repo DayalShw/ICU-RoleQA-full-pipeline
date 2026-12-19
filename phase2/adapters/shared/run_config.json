@@ -1,0 +1,24 @@
+{
+  "adapter_name": "shared",
+  "base_model": "Qwen/Qwen3-8B",
+  "training_file": "train_shared.jsonl",
+  "training_examples": 3228,
+  "dev_file": "dev_shared.jsonl",
+  "dev_examples": 459,
+  "checkpoint_selected_on": "lowest eval_loss",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "learning_rate": 0.0002,
+  "epochs": 5,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "max_seq_length": 1536,
+  "seed": 42
+}
