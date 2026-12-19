@@ -153,17 +153,13 @@ python phase2/faithfulness.py --conditions shared separate grounded grounded_rem
 python phase2/make_figures.py
 ```
 
-`faithfulness.py` defaults to two conditions. The four above are the ones reported in the paper.
+`faithfulness.py` defaults to two conditions. 
 
-`--scope` on step 9 runs the role boundary judge and writes `scope_test.json`, which figure 5B is drawn from.
+`--scope` on step 9 runs the role boundary judge and writes `scope_test.json` (figure 5B)
 
-`9_evaluate.py` takes about an hour on a CPU the first time, since it scores every answer with BERTScore. `10_bootstrap.py` reuses those margins.
+`9_evaluate.py` scores every answer with BERTScore. `10_bootstrap.py` reuses those margins.
 
-Two figures need the dataset file rather than the result files above. Place it in `phase2/data/` or pass its path:
-
-```bash
-python phase2/make_figures.py path/to/clinical_role_qa_squad_open.json
-```
+The figures need the dataset file. Place it in `phase2/data/`
 
 
 ## How the filtering works
