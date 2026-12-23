@@ -155,7 +155,7 @@ python phase2/make_figures.py
 
 `faithfulness.py` defaults to two conditions.
 
-`--scope` on step 9 runs the role boundary judge and writes `scope_test.json` (figure 5B).
+`--scope` on step 9 runs the role boundary judge and writes `scope_test.json`.
 
 `9_evaluate.py` scores every answer with BERTScore. `10_bootstrap.py` reuses those margins.
 
