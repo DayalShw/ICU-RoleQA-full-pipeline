@@ -25,3 +25,4 @@ phase2/data/*
 phase2/adapters/**
 !phase2/adapters/*/
 !phase2/adapters/*/run_config.json
+!phase2/adapters/*/training_log.csv
