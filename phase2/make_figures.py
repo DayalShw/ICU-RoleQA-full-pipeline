@@ -56,6 +56,7 @@ SCALE = LinearSegmentedColormap.from_list(
 
 def save(fig, name):
     fig.savefig(os.path.join(OUT, name + ".png"))
+    fig.savefig(os.path.join(OUT, name + ".pdf"))
 
 def load(name):
     return json.load(open(os.path.join(DATA, name)))
@@ -358,10 +359,9 @@ def learning_curve():
     print(f"figure8  300 questions reach {pct:.0f}% of the full-data margin")
 
 if __name__ == "__main__":
-    attrition()
-    similarity_hist()
-    margin_scope()
-    per_role()
-    matrices()
-    devloss()
-    learning_curve()
+    for fn in (attrition, similarity_hist, margin_scope, per_role,
+               matrices, devloss, learning_curve):
+        try:
+            fn()
+        except FileNotFoundError as e:
+            print(f"skipped {fn.__name__}: missing {os.path.basename(e.filename)}")
